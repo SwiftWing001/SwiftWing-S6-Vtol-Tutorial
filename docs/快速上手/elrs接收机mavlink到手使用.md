@@ -13,7 +13,7 @@
     2. 确保遥控器和接收机已启用 MAVLink 模式，否则无法使用 MAVLink 功能。
     3. 固件版本不一致，则参考mavlink固件刷写教程。
 
-固件刷写具体请看[mavlink固件刷写](mavlink固件刷写.md)
+固件刷写具体请看[mavlink固件刷写](https://swiftwing001.github.io/SwiftWing-Product-Introduction/elrs/mavlink固件刷写/)
 
 * 以Pocket为例，点击"SYS"按键，选择进入高频头界面
 
@@ -37,12 +37,12 @@
 
 ## 遥控器设置
 
-* 具体配置请参考[mavlink遥控器设置](mavlink遥控器设置.md)
+* 具体配置请参考[mavlink遥控器设置](https://swiftwing001.github.io/SwiftWing-Product-Introduction/elrs/mavlink遥控器设置/)
 
 
 ## 飞控配置
 
-* 具体配置请参考[mavlink飞控配置](mavlink飞控配置.md)
+* 具体配置请参考[mavlink飞控配置](https://swiftwing001.github.io/SwiftWing-Product-Introduction/elrs/mavlink飞控配置/)
 
 ## 手机连接设置
 
